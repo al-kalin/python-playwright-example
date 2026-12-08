@@ -1,1 +1,1 @@
-# automation-test-python-example
+# python-playwright-example
